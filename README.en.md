@@ -96,3 +96,7 @@ Open `http://<Pi LAN IP>:8080/mediamtx.html` in a browser and press "Action 3 é–
 - 6â€“7 s latency (HLS). Use WebRTC if you need low latency.
 - Start/stop success is judged by whether an RTMP connection exists. If the camera is out of range or powered off, it times out and shows a failure.
 - Stopping waits a fixed 12 s before sending the stop command (waiting for pairing to complete).
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details.
