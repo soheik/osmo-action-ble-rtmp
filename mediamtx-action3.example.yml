@@ -1,0 +1,29 @@
+# MediaMTX settings example for receiving the Osmo Action 3 RTMP stream.
+# Merge into your mediamtx.yml. Adjust the LAN subnet to your network.
+# Also open TCP 1935 to the LAN only in your firewall; never port-forward it.
+
+rtmp: true
+rtmpAddress: :1935
+
+# HLS stays on localhost; LAN viewing goes through proxy.py on port 8080.
+hls: true
+hlsAddress: 127.0.0.1:8888
+
+authInternalUsers:
+  # localhost (proxy.py / local tools): read any path, publish only to action3
+  - user: any
+    ips: ['127.0.0.1', '::1']
+    permissions:
+      - action: read
+      - action: publish
+        path: action3
+  # LAN clients (the camera): publish only to action3, no direct read
+  - user: any
+    ips: ['192.168.1.0/24']
+    permissions:
+      - action: publish
+        path: action3
+
+paths:
+  action3:
+    source: publisher

@@ -1,0 +1,4 @@
+wifi.txt
+osmo-live
+*.log
+__pycache__/
