@@ -1,6 +1,10 @@
-# osmo-action3-ble-rtmp
+# osmo-action-ble-rtmp
 
-DJI Osmo Action 3 のライブ配信を、DJI MimoなしでRaspberry PiからBLE経由で開始／停止し、LAN内のブラウザで見るための構成。
+日本語 | [English](README.en.md)
+
+DJI Osmo Action のライブ配信を、DJI MimoなしでRaspberry PiからBLE経由で開始／停止し、LAN内のブラウザで見るための構成。
+
+動作確認はOsmo Action 3で行った。BLE制御ツール自体はAction 3/4/5 Pro/6とPocket 3対応をうたっているが、そちらは未検証。
 
 ```
 [閲覧ページの開始ボタン]
